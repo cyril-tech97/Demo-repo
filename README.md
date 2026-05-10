@@ -1,3 +1,3 @@
 # Demo Respository
 
-A Description
+This is a Demo Repository
